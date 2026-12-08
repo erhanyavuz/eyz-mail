@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EyZ Mail · Gizlilik politikası</title>
+<meta name="description" content="EyZ Mail gizlilik politikası / privacy policy.">
+<link rel="stylesheet" href="stil.css">
+</head>
+<body>
+<main>
+<p><a href="./">← EyZ Mail</a></p>
+<h1>Gizlilik politikası</h1>
+<p class="alt">Son güncelleme: 8 Aralık 2026 · <a href="#en">English</a></p>
+
+<h2>Özet</h2>
+<p>EyZ Mail'in geliştiricisinin bir sunucusu yoktur. Uygulama geliştiriciye hiçbir veri göndermez; reklam, izleme ve kullanım ölçümü
+içermez. E-postaların telefonunda ve kendi posta sağlayıcında durur.</p>
+
+<h2>Telefonda saklananlar</h2>
+<p>Posta hesabı ayarların, hesap parolaların (telefonun güvenli anahtar deposuyla şifreli), indirilen e-postalar, arama dizini ve
+uygulama ayarların telefonda, uygulamanın kendi alanında saklanır. Uygulamayı kaldırınca bunlar silinir.</p>
+
+<h2>Posta sunucuları</h2>
+<p>Uygulama yalnız senin eklediğin hesapların posta sunucularına (Exchange, IMAP / SMTP, Outlook) bağlanır; e-postalar telefon ile bu
+sunucular arasında doğrudan gidip gelir.</p>
+
+<h2>Google hesabı ve Google Drive</h2>
+<ul>
+<li>Yedekleme isteğe bağlıdır; sen açmadıkça Google hesabına erişilmez.</li>
+<li>Açıldığında uygulama yalnız <code>https://www.googleapis.com/auth/drive.appdata</code> iznini ister. Bu izinle yalnız kendi gizli
+uygulama klasörünü görür; Drive'daki başka dosyalarını göremez, okuyamaz, değiştiremez.</li>
+<li>Bu klasöre tek bir dosya yazılır: posta hesabı ayarların, hesap parolaların ve uygulama ayarların. Amaç yalnız yedeklemek ve
+uygulamayı yeniden kurduğunda ya da telefon değiştirdiğinde bunları geri yüklemektir. E-postaların kendisi Drive'a yazılmaz.</li>
+<li>Dosya telefondan çıkmadan önce senin belirlediğin yedek parolasıyla şifrelenir (AES-256-GCM). Parola hiçbir yere gönderilmez;
+unutulursa yedek açılamaz.</li>
+<li>Google hesabından alınan veriler ve erişim belirteçleri geliştiriciye, reklam ağlarına ya da başka bir üçüncü tarafa aktarılmaz,
+satılmaz; reklam için ya da yapay zekâ modeli eğitmek için kullanılmaz. Erişim belirteçleri hiçbir yapay zekâ sağlayıcısına
+gönderilmez.</li>
+<li>EyZ Mail'in Google API'lerinden aldığı bilgileri kullanması ve aktarması,
+<a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Hizmetleri Kullanıcı Verileri Politikası</a>'na,
+Sınırlı Kullanım koşulları dahil, uyar.</li>
+</ul>
+
+<h2>Yapay zekâ özellikleri (isteğe bağlı)</h2>
+<p>Yapay zekâ özellikleri yalnız sen kendi Anthropic (Claude) API anahtarını eklersen ve ilgili düğmeye basarsan çalışır; anahtar
+telefonda saklanır. O işlem için gereken e-posta içeriği doğrudan Anthropic'e gider ve onun koşullarına göre işlenir. Hesap başına
+ayrıca onay istenir.</p>
+
+<h2>Diğer ağ bağlantıları</h2>
+<ul>
+<li>Uygulama yeni sürüm olup olmadığına bakmak için GitHub'a bağlanır. Bu istekte e-posta içeriği ya da Google hesabı bilgisi
+gönderilmez.</li>
+<li>Gönderen logoları açıksa, gönderenin alan adının kendi web sitesinden site simgesi indirilir (ayarlardan kapatılabilir).</li>
+<li>E-postadaki uzak resimler sen izin vermedikçe yüklenmez.</li>
+</ul>
+
+<h2>Verilerini silme ve izni geri alma</h2>
+<ul>
+<li>Uygulamada Ayarlar › Yedekleme › Yedeklemeyi kapat: yedekleme kapanır; "Drive'daki yedeği de sil" seçilirse yedek dosyası
+Drive'dan silinir.</li>
+<li>Google hesabında <a href="https://myaccount.google.com/connections">Üçüncü taraf bağlantıları</a> sayfasından EyZ Mail'in erişimini
+kaldırabilirsin.</li>
+<li>Google Drive › Ayarlar › Uygulamaları yönet bölümünden uygulamanın gizli klasöründeki verileri silebilirsin.</li>
+<li>Telefondaki veriler uygulama kaldırılınca silinir.</li>
+</ul>
+
+<h2>İletişim</h2>
+<p>Sorular için: <a href="https://github.com/erhanyavuz/eyz-mail/issues">github.com/erhanyavuz/eyz-mail/issues</a></p>
+
+<hr>
+
+<h1 id="en">Privacy policy</h1>
+<p class="alt">Last updated: 8 December 2026</p>
+
+<h2>Summary</h2>
+<p>The developer of EyZ Mail runs no server. The app sends no data to the developer and contains no ads, tracking or analytics. Your
+e-mails stay on your phone and with your own mail provider.</p>
+
+<h2>Data stored on the phone</h2>
+<p>Your mail account settings, account passwords (encrypted with the phone's secure key store), downloaded e-mails, the search index
+and app settings are stored on the phone in the app's own storage. They are deleted when the app is uninstalled.</p>
+
+<h2>Mail servers</h2>
+<p>The app connects only to the mail servers of the accounts you add (Exchange, IMAP / SMTP, Outlook); e-mails travel directly
+between the phone and those servers.</p>
+
+<h2>Google account and Google Drive</h2>
+<ul>
+<li>Backup is optional; the app does not access a Google account unless you turn it on.</li>
+<li>When backup is on, the app requests only the <code>https://www.googleapis.com/auth/drive.appdata</code> scope. With it the app can
+see only its own hidden app data folder; it cannot see, read or change any other file in your Drive.</li>
+<li>A single file is written to that folder: your mail account settings, account passwords and app settings. The sole purpose is
+backup and restoring them when you reinstall the app or change phones. Your e-mails themselves are not written to Drive.</li>
+<li>The file is encrypted on the phone with a backup passphrase you choose (AES-256-GCM) before it leaves the phone. The passphrase is
+never sent anywhere; the backup cannot be opened if it is forgotten.</li>
+<li>Data obtained from your Google account and access tokens are not transferred or sold to the developer, to advertising networks or
+to any other third party, and are not used for advertising or to train AI models. Access tokens are never sent to any AI provider.</li>
+<li>EyZ Mail's use and transfer of information received from Google APIs adheres to the
+<a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the
+Limited Use requirements.</li>
+</ul>
+
+<h2>AI features (optional)</h2>
+<p>AI features work only if you add your own Anthropic (Claude) API key and press the relevant button; the key is stored on the
+phone. The e-mail content needed for that action is sent directly to Anthropic and handled under its terms. Consent is asked
+separately for each account.</p>
+
+<h2>Other network connections</h2>
+<ul>
+<li>The app contacts GitHub to check whether a new version is available. No e-mail content or Google account information is sent in
+that request.</li>
+<li>If sender logos are on, a site icon is downloaded from the website of the sender's own domain (can be turned off in settings).</li>
+<li>Remote images in an e-mail are not loaded unless you allow them.</li>
+</ul>
+
+<h2>Deleting your data and revoking access</h2>
+<ul>
+<li>In the app, Settings › Backup › Turn off backup stops the backup; if "Also delete the backup from Drive" is chosen, the backup
+file is deleted from Drive.</li>
+<li>You can remove EyZ Mail's access on the <a href="https://myaccount.google.com/connections">Third-party connections</a> page of
+your Google account.</li>
+<li>You can delete the app's hidden folder data in Google Drive › Settings › Manage apps.</li>
+<li>Data on the phone is deleted when the app is uninstalled.</li>
+</ul>
+
+<h2>Contact</h2>
+<p>Questions: <a href="https://github.com/erhanyavuz/eyz-mail/issues">github.com/erhanyavuz/eyz-mail/issues</a></p>
+
+<footer>
+<a href="./">EyZ Mail</a> · <a href="kosullar.html">Kullanım koşulları · Terms of service</a>
+</footer>
+</main>
+</body>
+</html>
